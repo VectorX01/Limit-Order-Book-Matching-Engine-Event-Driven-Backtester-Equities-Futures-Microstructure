@@ -1,0 +1,13 @@
+build/
+build-*/
+.venv/
+__pycache__/
+*.pyc
+*.so
+.pytest_cache/
+compile_commands.json
+data/*.csv
+results/*.json
+results/*.csv
+results/*.txt
+.DS_Store
